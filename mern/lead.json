@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "65c300000000000000000001",
+    "name": "Ravi Kumar",
+    "email": "ravi@mail.com",
+    "status": "New",
+    "assignedTo": "65b200000000000000000001",
+    "company": "65a100000000000000000001",
+    "isDeleted": false
+  },
+  {
+    "_id": "65c300000000000000000002",
+    "name": "Priya Sharma",
+    "email": "priya@mail.com",
+    "status": "Contacted",
+    "assignedTo": "65b200000000000000000002",
+    "company": "65a100000000000000000002",
+    "isDeleted": false
+  },
+  {
+    "_id": "65c300000000000000000003",
+    "name": "Karan Singh",
+    "email": "karan@mail.com",
+    "status": "Qualified",
+    "assignedTo": "65b200000000000000000003",
+    "company": "65a100000000000000000003",
+    "isDeleted": false
+  }
+]
+
+
+
+
+
+
+
+

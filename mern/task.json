@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Call Lead",
+    "lead": "65c300000000000000000001",
+    "assignedTo": "65b200000000000000000001",
+    "dueDate": "2026-02-10T10:00:00Z",
+    "status": "Pending"
+  },
+  {
+    "title": "Send Proposal",
+    "lead": "65c300000000000000000002",
+    "assignedTo": "65b200000000000000000002",
+    "dueDate": "2026-02-12T11:00:00Z",
+    "status": "In Progress"
+  },
+  {
+    "title": "Product Demo",
+    "lead": "65c300000000000000000003",
+    "assignedTo": "65b200000000000000000003",
+    "dueDate": "2026-02-15T12:00:00Z",
+    "status": "Completed"
+  }
+]
+

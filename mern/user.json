@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "65b200000000000000000001",
+    "name": "Vikram",
+    "email": "vikram@mail.com",
+    "password": "123456"
+  },
+  {
+    "_id": "65b200000000000000000002",
+    "name": "Arun",
+    "email": "arun@mail.com",
+    "password": "123456"
+  },
+  {
+    "_id": "65b200000000000000000003",
+    "name": "Meena",
+    "email": "meena@mail.com",
+    "password": "123456"
+  }
+]

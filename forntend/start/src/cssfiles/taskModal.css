@@ -1,0 +1,96 @@
+.task-modal-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(15,23,42,0.65);
+  backdrop-filter:blur(6px);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:2000;
+  animation:fadeIn .25s ease;
+}
+
+.task-modal-card{
+  width:440px;
+  background:#fff;
+  border-radius:16px;
+  padding:28px;
+  box-shadow:0 20px 45px rgba(0,0,0,0.15);
+  animation:slideUp .3s ease;
+}
+
+.task-modal-card h2{
+  margin-bottom:18px;
+  color:#111827;
+}
+
+.task-modal-form{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.task-modal-form input,
+.task-modal-form select{
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #d1d5db;
+  font-size:15px;
+  transition:.2s;
+}
+
+.task-modal-form input:focus,
+.task-modal-form select:focus{
+  outline:none;
+  border-color:#2563eb;
+  box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+.task-modal-actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+  margin-top:10px;
+}
+
+.save-btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 18px;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.save-btn:hover{
+  background:#1d4ed8;
+}
+
+.cancel-btn{
+  background:#f3f4f6;
+  border:none;
+  padding:10px 18px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.cancel-btn:hover{
+  background:#e5e7eb;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+@keyframes slideUp{
+  from{
+    transform:translateY(40px);
+    opacity:0;
+  }
+  to{
+    transform:translateY(0);
+    opacity:1;
+  }
+}

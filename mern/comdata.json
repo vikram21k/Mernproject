@@ -1,0 +1,21 @@
+[
+  {
+    "_id": "65a100000000000000000001",
+    "name": "TechNova",
+    "industry": "IT",
+    "location": "Bangalore"
+  },
+  {
+    "_id": "65a100000000000000000002",
+    "name": "FinEdge",
+    "industry": "Finance",
+    "location": "Mumbai"
+  },
+  {
+    "_id": "65a100000000000000000003",
+    "name": "HealthPlus",
+    "industry": "Healthcare",
+    "location": "Chennai"
+  }
+]
+
